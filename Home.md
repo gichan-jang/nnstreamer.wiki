@@ -23,6 +23,8 @@ $ sudo add-apt-repository ppa:nnstreamer/ppa
 $ sudo apt-get update
 $ sudo apt-get install nnstreamer
 ```
+Note that this may install tensorflow packaged by us.
+
 * Download nnstreamer example :
 ```
 $ sudo add-apt-repository ppa:nnstreamer-example/ppa
@@ -30,8 +32,6 @@ $ sudo apt-get update
 $ sudo apt-get install nnstreamer-example
 $ cd /usr/lib/nnstreamer/bin
 ```
-
-Note that this may install tensorflow packaged by us.
 
 As of 2018/10/13, we support 16.04 and 18.04
 
